@@ -62,6 +62,4 @@ The backend REST APIs are integrated with an Angular frontend to perform student
 
 ## Author
 
-Teja Chinthakindi
-
-GitHub: https://github.com/TEJA-1PER
+Rapaka Vinay Kumar
